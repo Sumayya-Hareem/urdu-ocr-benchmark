@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urdu OCR Benchmark</title>
+  <meta name="description" content="Compare how well OCR engines read Urdu. Draw test pages, run several engines, and export the results to Excel, Word or PDF.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b6b57'/%3E%3Cpath d='M9 22V10h4.5a3.5 3.5 0 0 1 0 7H9m7 5 6-12' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="#/setup">Urdu OCR Benchmark <span class="brand-ur" lang="ur" dir="rtl">اردو</span></a>
+      <nav id="steps" aria-label="Steps"></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site">
+    <div>
+      <span>Runs in your browser. Test pages and results stay on your device unless you pick a hosted engine.</span>
+      <a href="https://github.com/Sumayya-Hareem/urdu-ocr-benchmark">Source on GitHub</a>
+    </div>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:20px">This app needs JavaScript.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
